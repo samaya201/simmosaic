@@ -1,0 +1,317 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\student\\source\\repos\\simmosaic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\viewmodels\\memberviewmodels\\memberupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\viewmodels\\memberviewmodels\\memberupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\areas\\admin\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\areas\\admin\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\areas\\admin\\views\\member\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\areas\\admin\\views\\member\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\areas\\admin\\views\\member\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\areas\\admin\\views\\member\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\areas\\admin\\views\\member\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\areas\\admin\\views\\member\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\helpers\\filehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\helpers\\filehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\viewmodels\\memberviewmodels\\membergetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\viewmodels\\memberviewmodels\\membergetvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\viewmodels\\memberviewmodels\\membercreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\viewmodels\\memberviewmodels\\membercreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Migrations\\20260114104402_AddedTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:mosaic\\Migrations\\20260114104402_AddedTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\model\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\model\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\model\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\model\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\configurations\\projectconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\configurations\\projectconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|c:\\users\\student\\source\\repos\\simmosaic\\mosaic\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E27641B8-8789-42D2-84BB-9621E1169442}|mosaic\\mosaic.csproj|solutionrelative:mosaic\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Areas\\Admin\\Views\\Member\\Update.cshtml",
+              "RelativeDocumentMoniker": "mosaic\\Areas\\Admin\\Views\\Member\\Update.cshtml",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Areas\\Admin\\Views\\Member\\Update.cshtml",
+              "RelativeToolTip": "mosaic\\Areas\\Admin\\Views\\Member\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T12:19:01.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Areas\\Admin\\Views\\Member\\Create.cshtml",
+              "RelativeDocumentMoniker": "mosaic\\Areas\\Admin\\Views\\Member\\Create.cshtml",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Areas\\Admin\\Views\\Member\\Create.cshtml",
+              "RelativeToolTip": "mosaic\\Areas\\Admin\\Views\\Member\\Create.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T11:42:29.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "mosaic\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "mosaic\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T11:40:50.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Areas\\Admin\\Views\\Member\\Index.cshtml",
+              "RelativeDocumentMoniker": "mosaic\\Areas\\Admin\\Views\\Member\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Areas\\Admin\\Views\\Member\\Index.cshtml",
+              "RelativeToolTip": "mosaic\\Areas\\Admin\\Views\\Member\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T11:39:42.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FileHelper.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Helpers\\FileHelper.cs",
+              "RelativeDocumentMoniker": "mosaic\\Helpers\\FileHelper.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Helpers\\FileHelper.cs",
+              "RelativeToolTip": "mosaic\\Helpers\\FileHelper.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAB4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T11:19:06.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MemberUpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\ViewModels\\MemberViewModels\\MemberUpdateVM.cs",
+              "RelativeDocumentMoniker": "mosaic\\ViewModels\\MemberViewModels\\MemberUpdateVM.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\ViewModels\\MemberViewModels\\MemberUpdateVM.cs",
+              "RelativeToolTip": "mosaic\\ViewModels\\MemberViewModels\\MemberUpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T11:15:12.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MemberCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\ViewModels\\MemberViewModels\\MemberCreateVM.cs",
+              "RelativeDocumentMoniker": "mosaic\\ViewModels\\MemberViewModels\\MemberCreateVM.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\ViewModels\\MemberViewModels\\MemberCreateVM.cs",
+              "RelativeToolTip": "mosaic\\ViewModels\\MemberViewModels\\MemberCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T11:12:46.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MemberGetVM.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\ViewModels\\MemberViewModels\\MemberGetVM.cs",
+              "RelativeDocumentMoniker": "mosaic\\ViewModels\\MemberViewModels\\MemberGetVM.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\ViewModels\\MemberViewModels\\MemberGetVM.cs",
+              "RelativeToolTip": "mosaic\\ViewModels\\MemberViewModels\\MemberGetVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:50:10.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MemberController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Areas\\Admin\\Controllers\\MemberController.cs",
+              "RelativeDocumentMoniker": "mosaic\\Areas\\Admin\\Controllers\\MemberController.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Areas\\Admin\\Controllers\\MemberController.cs",
+              "RelativeToolTip": "mosaic\\Areas\\Admin\\Controllers\\MemberController.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAgwIMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:45:24.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260114104402_AddedTables.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Migrations\\20260114104402_AddedTables.cs",
+              "RelativeDocumentMoniker": "mosaic\\Migrations\\20260114104402_AddedTables.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Migrations\\20260114104402_AddedTables.cs",
+              "RelativeToolTip": "mosaic\\Migrations\\20260114104402_AddedTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:44:02.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "mosaic\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "mosaic\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:34:37.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Program.cs",
+              "RelativeDocumentMoniker": "mosaic\\Program.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Program.cs",
+              "RelativeToolTip": "mosaic\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:32:15.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\appsettings.json",
+              "RelativeDocumentMoniker": "mosaic\\appsettings.json",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\appsettings.json",
+              "RelativeToolTip": "mosaic\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-14T10:30:52.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoryConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Configurations\\CategoryConfiguration.cs",
+              "RelativeDocumentMoniker": "mosaic\\Configurations\\CategoryConfiguration.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Configurations\\CategoryConfiguration.cs",
+              "RelativeToolTip": "mosaic\\Configurations\\CategoryConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:24:08.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Model\\Member.cs",
+              "RelativeDocumentMoniker": "mosaic\\Model\\Member.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Model\\Member.cs",
+              "RelativeToolTip": "mosaic\\Model\\Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:14:14.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Model\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "mosaic\\Model\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Model\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "mosaic\\Model\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:13:44.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProjectConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Configurations\\ProjectConfiguration.cs",
+              "RelativeDocumentMoniker": "mosaic\\Configurations\\ProjectConfiguration.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\Configurations\\ProjectConfiguration.cs",
+              "RelativeToolTip": "mosaic\\Configurations\\ProjectConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAACiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:09:47.336Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

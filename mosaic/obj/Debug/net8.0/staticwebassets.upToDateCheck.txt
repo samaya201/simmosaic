@@ -1050,3 +1050,4 @@ wwwroot\scss\bootstrap\_type.scss
 wwwroot\scss\bootstrap\_utilities.scss
 wwwroot\scss\bootstrap\_variables.scss
 wwwroot\scss\style.scss
+wwwroot\images\772d5e4c-ff0f-4eb6-9347-b26774edd1e8image_2.jpg

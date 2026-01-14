@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Səmayə\\Desktop\\c#\\mosaic\\mosaic\\mosaic.csproj": {}
+    "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\mosaic.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Səmayə\\Desktop\\c#\\mosaic\\mosaic\\mosaic.csproj": {
+    "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\mosaic.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Səmayə\\Desktop\\c#\\mosaic\\mosaic\\mosaic.csproj",
+        "projectUniqueName": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\mosaic.csproj",
         "projectName": "mosaic",
-        "projectPath": "C:\\Users\\Səmayə\\Desktop\\c#\\mosaic\\mosaic\\mosaic.csproj",
-        "packagesPath": "C:\\Users\\Səmayə\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Səmayə\\Desktop\\c#\\mosaic\\mosaic\\obj\\",
+        "projectPath": "C:\\Users\\student\\source\\repos\\simmosaic\\mosaic\\mosaic.csproj",
+        "packagesPath": "C:\\Users\\student\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\student\\Source\\Repos\\simmosaic\\mosaic\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Səmayə\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\student\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -50,6 +50,16 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.23, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.23, )"
+            },
             "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
               "target": "Package",
               "version": "[8.0.22, )"
@@ -74,7 +84,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

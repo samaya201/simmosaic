@@ -1,0 +1,41 @@
+﻿@model List<MemberGetVM>
+<div class="container">
+    <div class="row">
+
+        <div class="row">
+            <a asp-action="Create" class="btn btn-success"> Create</a>
+        </div>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th scope="col">Id</th>
+                    <th scope="col">Title</th>
+                    <th scope="col">Description</th>
+                    <th scope="col">CategoryName</th>
+                    <th scope="col">Price</th>
+                    <th scope="col">Image</th>
+                    <th scope="col">Rating</th>
+                    <th scope="col">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach(var member in Model)
+                {
+                    <tr>
+                        <th scope="row">@member.Id</th>
+                        <td>@member.FullName</td>
+                        <td>@member.Description</td>
+                        <td>@member.CategoryName</td>
+                        <td><img src="~/images/@member.ImagePath"/></td>
+                        <td>
+                            <a asp-action="Update" asp-route-id="@member.Id" asp-controller="Member" class="btn btn-warning">Update</a>
+                            <a asp-action="Delete" asp-route-id="@member.Id" asp-controller="Member" class="btn btn-danger">Delete</a>
+                            
+                        </td>
+                    </tr>
+                }
+
+            </tbody>
+        </table>
+    </div>
+</div>

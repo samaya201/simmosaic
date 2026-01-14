@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("mosaic")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+abf74091d6eab7ff2d58e65507db1682b5310dfe")]
 [assembly: System.Reflection.AssemblyProductAttribute("mosaic")]
 [assembly: System.Reflection.AssemblyTitleAttribute("mosaic")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
